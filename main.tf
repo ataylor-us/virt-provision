@@ -35,7 +35,7 @@ locals {
   vms = {
     dev0     = { vcpu = 2, memory_mib = 2048, disk_gib = 20, autostart = true }
     # dev1    = { vcpu = 2, memory_mib = 4096, disk_gib = 32, bridge = "br9" }
-    dev2     = { vcpu = 6, memory_mib = 10240, bridge = "br10", autostart = true, existing = true }
+    dev2     = { vcpu = 6, memory_mib = 13312, bridge = "br10", autostart = true, existing = true }
     dev3     = { vcpu = 2, memory_mib = 2048, bridge = "br13", autostart = true, existing = true }
     # dev4     = { vcpu = 2, memory_mib = 4096, disk_gib = 20, bridge = "br12" }
     bog      = { vcpu = 2, memory_mib = 2048, bridge = "br11", autostart = true, existing = true }
